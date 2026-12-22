@@ -2,6 +2,16 @@
 
 在本机把 DeepSeek 的网页搜索、网页抓取、OCR、语音合成和语音转写接入支持 stdio MCP 的 Agent。Agent 启动本地 Node.js 子进程，子进程通过 HTTPS 调用 DeepSeek API。无需部署、开放端口或常驻服务。
 
+## 快速运行
+
+无需克隆仓库，可以直接通过 GitHub 运行（需要 Node.js 22 或更新版本）：
+
+```sh
+npx -y github:wyf0931/pi-deepseek-tools
+```
+
+MCP 客户端配置可使用 `command: "npx"`、`args: ["-y", "github:wyf0931/pi-deepseek-tools"]`，并通过环境变量 `DEEPSEEK_API_KEY` 或下方的用户级 `.env` 文件提供密钥。
+
 ## 安装
 
 需要 Node.js 22 或更新版本。在仓库目录运行：

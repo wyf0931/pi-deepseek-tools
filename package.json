@@ -1,8 +1,7 @@
 {
   "name": "pi-deepseek-tools",
   "version": "0.1.0",
-  "private": true,
-  "description": "Local stdio MCP server for DeepSeek Tools APIs",
+  "description": "Stdio MCP server for DeepSeek Tools APIs",
   "type": "module",
   "bin": {
     "deepseek-tools-mcp": "./server.js"
